@@ -1,0 +1,5 @@
+firstname,lastname,role,access,decision
+John,Smith,HR Analyst,HR Portal,Keep
+Mary,Jones,Finance Analyst,Payroll System,Keep
+Peter,Brown,IT Admin,Azure Portal,Remove
+Sarah,Wilson,Operations Analyst,Operations Dashboard,Keep
